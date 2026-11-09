@@ -1,0 +1,108 @@
+body {
+  background-color: white;
+  color: #2c3758;
+}
+
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 2.5rem;
+  font-size: 1rem;
+  line-height: 1.75;
+  text-align: left;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #1d3557;
+  margin-bottom: 0.1rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+.aside {
+  margin-bottom: 1rem;
+}
+
+/* HEADER STYLES
+   ========================= */
+
+header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #dddddd;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1d3557;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #1d3557;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+nav a:hover {
+  color: #457b9d;
+}
+
+
+/* BUTTON
+   ========================= */
+.btn {
+  display: inline-block;
+  background-color: #1d3557;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.75rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 0.4rem;
+}
+
+.btn:hover {
+  color: #457b9d;
+}
+
+/* FOOTER
+   ========================= */
+
+footer {
+  padding: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  border-top: 1px solid #dddddd;
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto 2rem;
+}
+
+footer a {
+  font-size: 160%;
+  text-decoration: none;
+  color: #1d3557;
+}
+
+footer a:hover {
+  color: #457b9d;
+  text-shadow: 0 0 5px white;
+}
