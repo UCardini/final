@@ -7,6 +7,7 @@
 
     <link rel="stylesheet" href="reset.css">
     <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="gallery.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   </head>
 
@@ -18,8 +19,8 @@
       <ul>
         <li><a href="./index.html">Home</a></li>
         <li><a href="./about.html">About</a></li>
-        <li><a href="./proj01.html">Project 1</a></li>
-        <li><a href="./proj02.html">Project 2</a></li>
+        <li><a href="./proj01.html">SeniorDesign</a></li>
+        <li><a href="./proj02.html">SmartFloortile</a></li>
       </ul>
     </nav>
   </header>
@@ -28,23 +29,59 @@
   <main>
     <h2>Senior Design Project</h2>
     <p>
-      This is my senior capstone project, currently still in progress with anticipated completion of January 2027.
+    This is my senior capstone project, currently still in progress with anticipated completion of January 2027.<br>
+    <a href="https://github.com/UCardini/Senior-Design/blob/main">Project Source</a>
     </p>
 
     <h2>Overview</h2>
     <p>
-      #
+    This senior Design project isn't the standard project. For my project my team is working on running an experiment and writing an academic paper about the results we gather. 
+    </p>
+    <p>
+    Our project currenly consists of steganalysis on encoded messages within compressible and non-compressed file types. 
+    </p>
+    <p>
+    We haven't decided the framing yet as we haven't began writing the paper yet and we're only on the first semester of our two semester Senior-Design class. With this in mind we expect to finish this project over the winter break to have a academic paper ready to submit in early January.
     </p>
 
-    <h2>Technologies Used</h2>
     <p>
-      #
+    Currently our pipeline to completing our experiment consists of four stages, C1 (image prep) C2 (embedding) C3 (detection) C4 (comparison).
     </p>
 
-    <h2>Status</h2>
+    <h4>
+      C1 (image preperation)
+    </h4>
+
     <p>
-      #
+    In order to do our experiment we must have a dataset of images in both PNG and JPEG file formats. We do this through a dataset called <a href="https://www.kaggle.com/datasets/lunan0/bossbase-1-01">BOSSbase_1.01</a>. This dataset contains 10,000 grayscale images with a resolution of 512x512 and provides our benchmark images and will hopefully give us good results. We get images of the filetype PGM and we must convert these images into JPEG and PNG file formats respecively and place them into a directory called original.
     </p>
+
+    <h5>Images</h5>
+    <p>
+    The following are examples of images that are within this dataset.
+    </p>
+    <div class="gallery">
+      <img class="thumbnail" src="images/1823.png" alt="Gallery image 1">
+      <img class="thumbnail" src="images/3202.png" alt="Gallery image 2">
+      <img class="thumbnail" src="images/4574.png" alt="Gallery image 3">
+      <img class="thumbnail" src="images/4708.png" alt="Gallery image 4">
+      <img class="thumbnail" src="images/5266.png" alt="Gallery image 5">
+      <!-- add show more btn -->
+      <!-- <img class="thumbnail" src="images/6492.png" alt="Gallery image 6"> -->
+      <!-- <img class="thumbnail" src="images/777.png"  alt="Gallery image 7"> -->
+      <!-- <img class="thumbnail" src="images/7986.png" alt="Gallery image 8"> -->
+      <!-- <img class="thumbnail" src="images/8606.png" alt="Gallery image 9"> -->
+      <!-- <img class="thumbnail" src="images/9371.png" alt="Gallery image 10"> -->
+    </div>
+
+    <h4>C2 (embedding)</h4>
+    <p>
+      For each image we pull from this dataset for our experiment we will take the original images and embed a message. This message can be anything. We will embed the message into eachy filetype and save this into a directory called encoded.
+    </p>
+    <h4>C3 (detection)</h4>
+    <p>This is the important part we will take the images and use a chi-square statistical test to decern how detectible the messages are within the images. This information will then be stored into a csv file tracking the detectability of the message in each file type, encoded and decoded.</p>
+    <h4>C4 (comparison)</h4>
+    <p>We can then compare and the results and identify which image type is more detectible.</p>
   </main>
   <footer>
     <a href="https://www.linkedin.com/in/ucardini/">

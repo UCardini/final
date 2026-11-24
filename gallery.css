@@ -1,0 +1,20 @@
+/* created for doing grid of images similar to the lighbox example. */
+/* I would like to expand on this. */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+}
+
+.thumbnail {
+  width: 100%;
+  display: block;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.thumbnail:hover {
+  transform: scale(1.02);
+}
