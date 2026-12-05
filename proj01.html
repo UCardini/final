@@ -35,30 +35,30 @@
 
     <h2>Overview</h2>
     <p>
-    This senior Design project isn't the standard project. For my project my team is working on running an experiment and writing an academic paper about the results we gather. 
+    This senior design project isn't the standard project. For my project my team is running an experiment and writing an academic paper about the results we gather.
     </p>
     <p>
-    Our project currenly consists of steganalysis on encoded messages within compressible and non-compressed file types. 
+    Our project currently consists of steganalysis on encoded messages within compressed and non-compressed file types.
     </p>
     <p>
-    We haven't decided the framing yet as we haven't began writing the paper yet and we're only on the first semester of our two semester Senior-Design class. With this in mind we expect to finish this project over the winter break to have a academic paper ready to submit in early January.
+    We haven't decided the framing yet, as we haven't begun writing the paper and we're only in the first semester of our two semester Senior Design class. With this in mind we expect to finish this project over the winter break and have an academic paper ready to submit in early January.
     </p>
 
     <p>
-    Currently our pipeline to completing our experiment consists of four stages, C1 (image prep) C2 (embedding) C3 (detection) C4 (comparison).
+    Currently our pipeline for completing our experiment consists of four stages: C1 (image prep), C2 (embedding), C3 (detection) and C4 (comparison).
     </p>
 
     <h4>
-      C1 (image preperation)
+      C1 (image preparation)
     </h4>
 
     <p>
-    In order to do our experiment we must have a dataset of images in both PNG and JPEG file formats. We do this through a dataset called <a href="https://www.kaggle.com/datasets/lunan0/bossbase-1-01">BOSSbase_1.01</a>. This dataset contains 10,000 grayscale images with a resolution of 512x512 and provides our benchmark images and will hopefully give us good results. We get images of the filetype PGM and we must convert these images into JPEG and PNG file formats respecively and place them into a directory called original.
+    In order to do our experiment we must have a dataset of images in both PNG and JPEG file formats. We do this through a dataset called <a href="https://www.kaggle.com/datasets/lunan0/bossbase-1-01">BOSSbase_1.01</a>. This dataset contains 10,000 grayscale images with a resolution of 512x512 and provides our benchmark images, which will hopefully give us good results. The images come as PGM files, and we convert them into JPEG and PNG file formats respectively and place them into a directory called original.
     </p>
 
     <h5>Images</h5>
     <p>
-    The following are examples of images that are within this dataset.
+    The following are examples of images that are within this dataset. Click an image to enlarge it.
     </p>
     <div class="gallery">
       <img class="thumbnail" src="images/1823.png" alt="Gallery image 1">
@@ -74,14 +74,22 @@
       <!-- <img class="thumbnail" src="images/9371.png" alt="Gallery image 10"> -->
     </div>
 
+    <!-- One shared lightbox. JavaScript fills in the image and shows it. -->
+    <div class="lightbox" id="lightbox">
+      <div class="lightbox-content">
+        <button class="close-btn" id="close-btn">&times;</button>
+        <img id="lightbox-img" src="" alt="">
+      </div>
+    </div>
+
     <h4>C2 (embedding)</h4>
     <p>
-      For each image we pull from this dataset for our experiment we will take the original images and embed a message. This message can be anything. We will embed the message into eachy filetype and save this into a directory called encoded.
+      For each image we pull from this dataset for our experiment, we will take the original image and embed a message. This message can be anything. We will embed the message into each file type and save the result into a directory called encoded.
     </p>
     <h4>C3 (detection)</h4>
-    <p>This is the important part we will take the images and use a chi-square statistical test to decern how detectible the messages are within the images. This information will then be stored into a csv file tracking the detectability of the message in each file type, encoded and decoded.</p>
+    <p>This is the important part. We will take the images and use a chi-square statistical test to discern how detectable the messages are within the images. This information will then be stored in a CSV file tracking the detectability of the message in each file type, encoded and decoded.</p>
     <h4>C4 (comparison)</h4>
-    <p>We can then compare and the results and identify which image type is more detectible.</p>
+    <p>We can then compare the results and identify which image type is more detectable.</p>
   </main>
   <footer>
     <a href="https://www.linkedin.com/in/ucardini/">
@@ -95,6 +103,8 @@
     </a>
   </footer>
 </div>
-  
+
+<script src="Lightbox.js"></script>
+
 </body>
 </html>

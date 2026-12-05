@@ -1,26 +1,78 @@
-body {
-  background-color: white;
-  color: #2c3758;
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: url("./OrangeGrain.png");
+  background-size: 200px;
+  background-repeat: repeat;
+  opacity: 0.05; /* 0.05 = barely there, 0.15+ = heavy */
 }
 
+body {
+  isolation: isolate;
+  background-color: #F5EBDF;
+  color: #2B2622;
+  font-family: system-ui, sans-serif;
+}
+
+main ::selection {
+  background-color: #F6D3C4;
+}
+
+/* Content sits on a clean, smooth card so the text stays sharp */
 main {
   width: 90%;
   max-width: 1000px;
-  margin: 2rem auto;
-  padding: 2.5rem;
+  margin: 1.5rem auto;
+  padding: 1.5rem 2.5rem;
   font-size: 1rem;
   line-height: 1.75;
   text-align: left;
+  background-color: #FFFAF3;
+  border: 1px solid #E5D3C0;
+  border-radius: 0.75rem;
+  box-shadow: 0 1rem 5rem rgba(38, 50, 56, 0.12);
 }
 
 h2 {
   font-size: 1.5rem;
-  color: #1d3557;
+  color: #2B2622;
+  margin-top: 1.5rem;
   margin-bottom: 0.1rem;
+}
+
+h4,
+h5 {
+  color: #5B6B73;
+}
+
+h4 {
+  font-weight: bold;
+  margin-top: 1rem;
 }
 
 p {
   margin-bottom: 1rem;
+}
+
+/* The reset removes bullets, so bring them back inside the content card */
+main ul {
+  list-style: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Inline links inside paragraphs, like Project Source */
+main p a {
+  color: #B04A2E;
+  text-underline-offset: 3px;
+}
+
+main p a:hover {
+  color: #2B2622;
 }
 
 .aside {
@@ -31,8 +83,7 @@ p {
    ========================= */
 
 header {
-  background-color: #ffffff;
-  border-bottom: 1px solid #dddddd;
+  background-color: #263238;
   padding: 1rem 2rem;
   display: flex;
   justify-content: space-between;
@@ -43,7 +94,7 @@ header {
 header h1 {
   font-size: 2rem;
   font-weight: bold;
-  color: #1d3557;
+  color: #FBF3E8;
 }
 
 nav ul {
@@ -54,13 +105,13 @@ nav ul {
 
 nav a {
   text-decoration: none;
-  color: #1d3557;
+  color: #FBF3E8;
   font-weight: bold;
   font-size: 1.5rem;
 }
 
 nav a:hover {
-  color: #457b9d;
+  color: #F0B49C;
 }
 
 
@@ -68,17 +119,20 @@ nav a:hover {
    ========================= */
 .btn {
   display: inline-block;
-  background-color: #1d3557;
-  color: white;
+  background-color: #263238;
+  color: #FFFAF3;
   text-decoration: none;
   font-weight: bold;
-  font-size: 0.75rem;
-  padding: 0.1rem 0.5rem;
+  font-size: 0.875rem;
+  padding: 0.5rem 1rem;
   border-radius: 0.4rem;
+  margin-bottom: 1.5rem;
+  transition: background-color 0.2s ease;
 }
 
 .btn:hover {
-  color: #457b9d;
+  background-color: #B04A2E;
+  color: #FFFAF3;
 }
 
 /* FOOTER
@@ -90,7 +144,7 @@ footer {
   justify-content: center;
   align-items: center;
   gap: 2rem;
-  border-top: 1px solid #dddddd;
+  border-top: 1px solid #E5D3C0;
   width: 90%;
   max-width: 1000px;
   margin: 0 auto 2rem;
@@ -99,10 +153,9 @@ footer {
 footer a {
   font-size: 160%;
   text-decoration: none;
-  color: #1d3557;
+  color: #2B2622;
 }
 
 footer a:hover {
-  color: #457b9d;
-  text-shadow: 0 0 5px white;
+  color: #B04A2E;
 }

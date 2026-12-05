@@ -1,4 +1,98 @@
 # Final
+
+`2026-12-04`
+## Final additions that are needed:
+* Add CTA, or more interesting homepage content. 
+* Replace the buttons saying "Learn More" with something a bit more interesting, or providing a better reason for the user to want to learn more.
+* Fix styling issues like: top border in the footer being like basically invisible (*just caught this*) 
+* Fix border and shadows around main. 
+* Fix padding inconsistencies if any. 
+* Don't really like the header nav, I don't know what I could replace it with but... I can look around.
+* Content frams need a little bit of work.
+* Need to add "see more" button onto the photos and next arrows for cycling images. (*curious how this will be done*)
+* Include more emphasis within the body paragraphs. It looks boring because it's monotone.
+* Do exploratory work finding out the ways in which the centered content frames are made. 
+* About me could include an image, or, well, something... books, movies. Homelabbing, ANYTHING... RELIVANT...
+* Could fix zoom to fit screen instead of spacing out all weird, Don't know how to scale fonts or things like that but, Could figure out. 
+
+
+## Summary of changes:
+FP_CT1 and FP_CT4, have been closed and all that remains is FP_CT2 (making the homepage entice the user into exploring further), and FP_CT3 (adding images or call to actions that help drive traffic into other pages)
+
+These both go hand in hand.
+
+The styling looks great, I found a color pallet that I really like and that looks really nice. I really like lightmode colors that are easy on the eyes even in the dark and I think I was able to accomplish that. I changed the font to sans serif even though im still not sure what detail font is I do think the font looks much better.
+
+Added content for the about page.
+
+I added lightbox.js and gallery.css has the new lightbox styles.
+
+### Feedback from Professor Berning:
+* [x] `FP_CT1`: You are missing content on the about page. At this stage, the final should be pretty much complete with just some tweaks to make.
+* [ ] `FP_CT2`: You are also using the detail font and the homepage is bland and boring. The homepage is supposed to make me want to navigate further in the site and right now, this doesn't do that.
+* [ ] `FP_CT3`: I would add some images and or a CTA to encourage folks to navigate into the site.
+* [x] `FP_CT4`: For the SeniorDesign page, I would add a Lightbox so I can view the larger versions of the images.
+
+### How I plan on addressing these issues:
+
+
+`FP_CT1` -- should be easy to address this critique and close this
+* The missing content is an easy fix just filling the content 
+
+`FP_CT2` -- a little more involved, (I'm not creative)
+* Speculating on how I could make it more interesting, 
+
+    * No idea what the detail font is I need to figure this out.
+
+    * I will be trying to find some new color pallet, I was thinking making accent coloring orange, and maybe playing with blue and green
+
+    * spice things up a little bit, fill some of the white space and include like textures maybe, I think it would be more nice to be paperlike or introduce some noise and having things that need to draw attention be higher precision and less noise. 
+        * https://forum.squarespace.com/topic/242826-put-grain-filter-over-coloured-background/
+        ```css
+        section[data-section-id="SECTION_ID"] {
+          position: relative;
+          overflow: hidden;
+        }
+
+        section[data-section-id="SECTION_ID"]::before {
+          content: "";
+          position: absolute;
+          inset: 0;
+          background-image: url("YOUR_NOISE_IMAGE_URL");
+          background-repeat: repeat;
+          opacity: 0.06;
+          pointer-events: none;
+          z-index: 1;
+        }
+
+        section[data-section-id="SECTION_ID"] > * {
+          position: relative;
+          z-index: 2;
+        }
+        ```
+
+        I have the grain file as `OrangeGrain.png`, it adds some nice color and it suprisingly does a job directing your eyes to the content frame.
+        I would say more so than it just being two different shades.
+
+
+
+`FP_CT3` -- Could be difficult to do because I would like it to still look professional.
+* Speculating on how I could give a Call to action.
+
+    * I could do a more elaborate home page detailing what steganography is and prompt the user 'If this interests you; check out my Senior-Design project.'
+
+    * I could include a side by side comparison aswell; Like and exaggerated display of what encoded LSB - steganography looks like when it's it's not masked well.
+
+`FP_CT3` -- Light boxes are a fairly simple addition, I need to find a way that makes it look good. Maybe with a dedicated viewer to navigate to the other examples without having to close out ideally.
+
+
+
+
+
+
+
+***
+
 Final Project
 
 `2026-11-23`
