@@ -83,7 +83,7 @@ I added lightbox.js and gallery.css has the new lightbox styles.
 
     * I could include a side by side comparison aswell; Like and exaggerated display of what encoded LSB - steganography looks like when it's it's not masked well.
 
-`FP_CT3` -- Light boxes are a fairly simple addition, I need to find a way that makes it look good. Maybe with a dedicated viewer to navigate to the other examples without having to close out ideally.
+`FP_CT4` -- Light boxes are a fairly simple addition, I need to find a way that makes it look good. Maybe with a dedicated viewer to navigate to the other examples without having to close out ideally.
 
 
 
